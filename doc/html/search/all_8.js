@@ -1,0 +1,16 @@
+var searchData=
+[
+  ['icolumn_0',['IColumn',['../conceptCoGaDB_1_1IColumn.htm',1,'CoGaDB']]],
+  ['icolumn_2ehpp_1',['IColumn.hpp',['../IColumn_8hpp.htm',1,'']]],
+  ['icolumntype_2',['IColumnType',['../conceptCoGaDB_1_1IColumnType.htm',1,'CoGaDB']]],
+  ['insert_3',['insert',['../classCoGaDB_1_1ColumnBase.htm#afd4a2a43c6f131f7c0c15d4c45158950',1,'CoGaDB::ColumnBase::insert(const ColumnType &amp;new_Value)'],['../classCoGaDB_1_1ColumnBase.htm#a7ece6a000d14b1c063d3127bd8b157b4',1,'CoGaDB::ColumnBase::insert(const value_type &amp;new_Value)'],['../classCoGaDB_1_1ColumnBase.htm#aae4d1902d995dcc4d99c255cfa7a8702',1,'CoGaDB::ColumnBase::insert(InputIterator first, Sentinel last)']]],
+  ['insert_5fimpl_4',['insert_impl',['../classCoGaDB_1_1DictionaryCompressedColumn.htm#a6c42707127689429967335659057355a',1,'CoGaDB::DictionaryCompressedColumn::insert_impl(const ColumnType &amp;new_value)'],['../classCoGaDB_1_1DictionaryCompressedColumn.htm#a901a95e7175072e75a89a2fcc21d6a26',1,'CoGaDB::DictionaryCompressedColumn::insert_impl(const value_type &amp;new_value)'],['../classCoGaDB_1_1DictionaryCompressedColumn.htm#a37db89fcfb068a93ea1c8cbe60f9715e',1,'CoGaDB::DictionaryCompressedColumn::insert_impl(const InputIterator &amp;first, const Sentinel &amp;last)'],['../classCoGaDB_1_1Column.htm#afa54e0fd7894e101b0dffde3adc80137',1,'CoGaDB::Column::insert_impl(const ColumnType &amp;new_value)'],['../classCoGaDB_1_1Column.htm#a635f066a92ac7c56b3b8ea1809390984',1,'CoGaDB::Column::insert_impl(const value_type &amp;new_value)'],['../classCoGaDB_1_1Column.htm#af64882836faca19df77d2d14aa037e99',1,'CoGaDB::Column::insert_impl(const InputIterator &amp;first, const Sentinel &amp;last)']]],
+  ['int_5',['INT',['../namespaceCoGaDB.htm#ac53a708d27568a6584e7c03b4ab659e5a53f93baa3057821107c750323892fa92',1,'CoGaDB']]],
+  ['introduction_6',['Introduction',['../index.htm#autotoc_md0',1,'']]],
+  ['iscompressed_7',['isCompressed',['../classCoGaDB_1_1ColumnBase.htm#adfd52322dd0a06c5daa13e4a8402f6bd',1,'CoGaDB::ColumnBase']]],
+  ['iscompressed_5fimpl_8',['isCompressed_impl',['../classCoGaDB_1_1CompressedColumn.htm#add18f7fec7acb755cfdcfddd90b33e79',1,'CoGaDB::CompressedColumn::isCompressed_impl()'],['../classCoGaDB_1_1Column.htm#aca1619a96b03150fe9ae7a9245f16df3',1,'CoGaDB::Column::isCompressed_impl()']]],
+  ['ismaterialized_9',['isMaterialized',['../classCoGaDB_1_1ColumnBase.htm#a5f81633d9204e67501736fd1cd51735b',1,'CoGaDB::ColumnBase']]],
+  ['ismaterialized_5fimpl_10',['isMaterialized_impl',['../classCoGaDB_1_1CompressedColumn.htm#a536f92ac1e5a1feec2910f02da7120e3',1,'CoGaDB::CompressedColumn::isMaterialized_impl()'],['../classCoGaDB_1_1Column.htm#ab404a410024f66cf91c4a79d35507133',1,'CoGaDB::Column::isMaterialized_impl()']]],
+  ['iterator_11',['Iterator',['../structCoGaDB_1_1ColumnBase_1_1Iterator.htm',1,'CoGaDB::ColumnBase&lt; D, T &gt;::Iterator'],['../structCoGaDB_1_1ColumnBase_1_1Iterator.htm#aa6079339cc79655cd0006fd67713d9a7',1,'CoGaDB::ColumnBase::Iterator::Iterator(Derived &amp;container, std::size_t pos)']]],
+  ['iterator_5fcategory_12',['iterator_category',['../structCoGaDB_1_1ColumnBase_1_1Iterator.htm#ad7c382dcfb503bda0c19da85f5096184',1,'CoGaDB::ColumnBase::Iterator']]]
+];

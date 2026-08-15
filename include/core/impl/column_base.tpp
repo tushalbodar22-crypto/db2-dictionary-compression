@@ -1,4 +1,8 @@
 #pragma once
+#include <filesystem>
+#include <system_error>
+#include <sstream>
+#include <stdexcept>
 
 namespace CoGaDB {
 
@@ -240,11 +244,28 @@ namespace CoGaDB {
     template<template<typename> class D, IColumnType T>
     void ColumnBase<D, T>::store(const std::string &path_) {
         std::string path(path_);
-        path += this->name_;
+        path += this->name_; 
+
+        // Ensure target directory exists
+        try {
+            std::filesystem::path p(path);
+            if (p.has_parent_path()) {
+                std::filesystem::create_directories(p.parent_path());
+            }
+        } catch (const std::filesystem::filesystem_error &e) {
+            std::ostringstream oss;
+            oss << "Failed to create directory for path '" << path << "': " << e.what();
+            throw std::runtime_error(oss.str());
+        }
 
         std::ofstream outfile(path.c_str(), std::ofstream::binary | std::ofstream::out | std::ofstream::trunc);
-        assert(outfile.is_open());
-        cereal::PortableBinaryOutputArchive oarchive(outfile);// Create an output archive
+        if (!outfile.is_open()) {
+            std::ostringstream oss;
+            oss << "Failed to open file for writing: '" << path << "' (errno=" << errno << ")";
+            throw std::runtime_error(oss.str());
+        }
+
+        cereal::PortableBinaryOutputArchive oarchive(outfile); // Create an output archive
         oarchive(self());
     }
 
@@ -254,6 +275,11 @@ namespace CoGaDB {
         path += this->name_;
 
         std::ifstream infile(path.c_str(), std::ifstream::binary | std::ifstream::in);
+        if (!infile.is_open()) {
+            std::ostringstream oss;
+            oss << "Failed to open file for reading: '" << path << "' (errno=" << errno << ")";
+            throw std::runtime_error(oss.str());
+        }
         cereal::PortableBinaryInputArchive ia(infile);
         ia(self());
     }

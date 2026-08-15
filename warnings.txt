@@ -1,0 +1,6 @@
+warning: source '../src' is not a readable file or directory... skipping.
+warning: source '../include' is not a readable file or directory... skipping.
+warning: source '../README.md' is not a readable file or directory... skipping.
+warning: No files to be processed, please check your settings, in particular INPUT, FILE_PATTERNS, and RECURSIVE
+E:/Summer_semeste_2026/database_implementation/Programming_task/db2_programming_project/html/graph_legend.dot:1: error: Problems running dot: exit code=-1, command='dot.exe', dir='E:/Summer_semeste_2026/database_implementation/Programming_task/db2_programming_project/html/', arguments='-Tpng -O graph_legend.dot'
+error: Failed to rename E:/Summer_semeste_2026/database_implementation/Programming_task/db2_programming_project/html/graph_legend.dot.png to E:/Summer_semeste_2026/database_implementation/Programming_task/db2_programming_project/html/graph_legend.png!

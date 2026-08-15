@@ -44,7 +44,7 @@ namespace CoGaDB {
         /***************** constructors and destructor *****************/
         //inherit constructor
         explicit ColumnBase(std::string name)
-            requires IColumn<Derived, value_type>
+            //requires IColumn<Derived, value_type>
             : name_(std::move(name)) {}
 
         /*! \brief returns database type of column (as defined in "SQL" statement)*/

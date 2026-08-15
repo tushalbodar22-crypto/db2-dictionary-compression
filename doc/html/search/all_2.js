@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['c_20background_0',['C++ Background',['../index.htm#autotoc_md10',1,'']]],
+  ['clearcontent_1',['clearContent',['../classCoGaDB_1_1ColumnBase.htm#a26aefe82075ea4b29670823c3c5e4250',1,'CoGaDB::ColumnBase']]],
+  ['clearcontent_5fimpl_2',['clearContent_impl',['../classCoGaDB_1_1DictionaryCompressedColumn.htm#a7745b027ef84b603705a2de3cb97273f',1,'CoGaDB::DictionaryCompressedColumn::clearContent_impl()'],['../classCoGaDB_1_1Column.htm#a9201f003ad67c7d172d84548ca0e7a32',1,'CoGaDB::Column::clearContent_impl()']]],
+  ['code_5fto_5fvalue_3',['code_to_value',['../classCoGaDB_1_1DictionaryCompressedColumn.htm#af0581e6c705e04773d2c815e4b3fedd4',1,'CoGaDB::DictionaryCompressedColumn']]],
+  ['cogadb_4',['CoGaDB',['../namespaceCoGaDB.htm',1,'']]],
+  ['col_5fone_5',['col_one',['../structColumn__Test__Fixture.htm#a959047d95687e197de588759e4b285b5',1,'Column_Test_Fixture']]],
+  ['col_5ftwo_6',['col_two',['../structColumn__Test__Fixture.htm#af0f5afd58a3de91f4034fea420409a5b',1,'Column_Test_Fixture']]],
+  ['column_7',['Column',['../classCoGaDB_1_1Column.htm',1,'CoGaDB::Column&lt; T &gt;'],['../classCoGaDB_1_1Column.htm#a28e90a7c717db6040714e46a51f9e4ca',1,'CoGaDB::Column::Column()']]],
+  ['column_8',['column',['../classCoGaDB_1_1DictionaryCompressedColumn.htm#ac6333f2d91a3c2f3869183ec1750bf9f',1,'CoGaDB::DictionaryCompressedColumn']]],
+  ['column_2ehpp_9',['column.hpp',['../column_8hpp.htm',1,'']]],
+  ['column_5fbase_2ehpp_10',['column_base.hpp',['../column__base_8hpp.htm',1,'']]],
+  ['column_5ftest_5ffixture_11',['Column_Test_Fixture',['../structColumn__Test__Fixture.htm',1,'Column_Test_Fixture&lt; C &gt;'],['../structColumn__Test__Fixture.htm#a3bd2d2b3cbdf82ec9a55cf7dfa3e0fd2',1,'Column_Test_Fixture::Column_Test_Fixture()']]],
+  ['columnbase_12',['ColumnBase',['../classCoGaDB_1_1ColumnBase.htm',1,'CoGaDB::ColumnBase&lt; D, T &gt;'],['../classCoGaDB_1_1ColumnBase.htm#affc2eb3de378bf7a1e7d71f3f9f8f103',1,'CoGaDB::ColumnBase::ColumnBase()']]],
+  ['columnbase_3c_20column_2c_20t_20_3e_13',['ColumnBase&lt; Column, T &gt;',['../classCoGaDB_1_1ColumnBase.htm',1,'CoGaDB']]],
+  ['columnbase_3c_20dictionarycompressedcolumn_2c_20t_20_3e_14',['ColumnBase&lt; DictionaryCompressedColumn, T &gt;',['../classCoGaDB_1_1ColumnBase.htm',1,'CoGaDB']]],
+  ['columnbase_3c_20impl_2c_20t_20_3e_15',['ColumnBase&lt; Impl, T &gt;',['../classCoGaDB_1_1ColumnBase.htm',1,'CoGaDB']]],
+  ['columntype_16',['ColumnType',['../namespaceCoGaDB.htm#a4ee33b3063b63e71fc6e7115e24ceb4b',1,'CoGaDB']]],
+  ['compressed_5fcolumn_2ehpp_17',['compressed_column.hpp',['../compressed__column_8hpp.htm',1,'']]],
+  ['compressedcolumn_18',['CompressedColumn',['../classCoGaDB_1_1CompressedColumn.htm',1,'CoGaDB::CompressedColumn&lt; Impl, T &gt;'],['../classCoGaDB_1_1CompressedColumn.htm#a791eb28dd7489040db9d2c7ef1088fb5',1,'CoGaDB::CompressedColumn::CompressedColumn()']]],
+  ['compressedcolumn_3c_20dictionarycompressedcolumn_2c_20t_20_3e_19',['CompressedColumn&lt; DictionaryCompressedColumn, T &gt;',['../classCoGaDB_1_1CompressedColumn.htm',1,'CoGaDB']]],
+  ['copy_20',['copy',['../classCoGaDB_1_1ColumnBase.htm#acb76817aa937bbe0e7ce8e57ef05ed30',1,'CoGaDB::ColumnBase']]],
+  ['copy_5fimpl_21',['copy_impl',['../classCoGaDB_1_1DictionaryCompressedColumn.htm#a3b457fbd421f6920945a569ee937f371',1,'CoGaDB::DictionaryCompressedColumn::copy_impl()'],['../classCoGaDB_1_1Column.htm#ab97a5303a0b15cf96f4562a5eb4cb168',1,'CoGaDB::Column::copy_impl()']]],
+  ['cur_5fval_22',['cur_val',['../classanonymous__namespace_02utils_8hpp_03_1_1RandomColumnDataGenerator.htm#ac49e26cec93fed7d2b56f7cb42200b20',1,'anonymous_namespace{utils.hpp}::RandomColumnDataGenerator']]]
+];

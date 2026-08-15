@@ -60,6 +60,17 @@ PROJECT_LOGO           =
 
 OUTPUT_DIRECTORY       = .
 
+# Project input directories. Use CMake variable so paths are absolute when
+# configured by CMake. This ensures doxygen works whether run from doc/ or
+# from the project root.
+INPUT                  = @CMAKE_SOURCE_DIR@/include @CMAKE_SOURCE_DIR@/src @CMAKE_SOURCE_DIR@/README.md
+
+# File patterns to consider as input. Add .tpp/.ipp templates used in this repo.
+FILE_PATTERNS          = *.h *.hpp *.hh *.c *.cpp *.tpp *.ipp
+
+# Recurse into input directories
+RECURSIVE              = YES
+
 # If the CREATE_SUBDIRS tag is set to YES then doxygen will create 4096 sub-
 # directories (in 2 levels) under the output directory of each output format and
 # will distribute the generated files over these directories. Enabling this

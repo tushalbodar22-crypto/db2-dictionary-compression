@@ -86,12 +86,15 @@ endif ()
 add_subdirectory(src)
 
 #add support for packaging sources for submission
-set(CPACK_SOURCE_GENERATOR "TGZ")
+# Generate source packages in TGZ and ZIP formats so a zip is available for
+# submission.
+set(CPACK_SOURCE_GENERATOR "TGZ;ZIP")
 set(CPACK_SOURCE_IGNORE_FILES
         \\.git/
         \\.git*
         \\.idea*
         \\.vscode/
+        \\.vs/
         \\.mypy_cache/
         \\.archive/
         "build*/"
